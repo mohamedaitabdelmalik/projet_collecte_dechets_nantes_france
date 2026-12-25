@@ -1,0 +1,47 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Collecte des déchets – Nantes Métropole</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700&family=Tajawal:wght@400;500;700&display=swap"><link rel="icon" type="image/svg+xml" href="favicon.svg"><link rel="stylesheet" href="style.css">
+</head><body>
+<aside>
+<header><div id="langs"><button data-l="fr">FR</button><button data-l="ar">ع</button><button data-l="en">EN</button></div><span class="logo">♻️</span><h1 data-t="title"></h1><p class="credit"><span data-t="atelier"></span><br><span dir="ltr">Mohamed AIT ABDELMALK · Mohammed ELOUAHMANI</span></p></header>
+<section class="card">
+<label><span data-t="waste"></span><select id="w"><option value="Ordure ménagère"></option><option value="Verre"></option><option value="Déchet recyclable"></option><option value="Papier-carton"></option></select></label>
+<label><span data-t="commune"></span><select id="c"></select></label>
+<label><span data-t="heat"></span><select id="heat"><option value=""></option><option value="Ordure ménagère"></option><option value="Verre"></option><option value="Déchet recyclable"></option><option value="Papier-carton"></option><option value="*"></option></select></label>
+<div id="scale" hidden><i></i><span data-t="low"></span><span data-t="high"></span></div>
+<label class="check"><input type="checkbox" id="all" checked> <span data-t="allpts"></span></label>
+<div class="types" id="types"></div>
+<label class="check"><input type="checkbox" id="lim" checked> <span data-t="limits"></span></label>
+<details class="legend"><summary data-t="legend"></summary><ul id="leg"></ul></details>
+<label><span data-t="base"></span><select id="b"></select></label>
+<label><span data-t="cap"></span><input id="q" type="number" value="30" min="6"></label>
+<label><span data-t="fill"></span><input id="f" type="number" value="70" min="10" max="100"></label>
+<label><span data-t="mode"></span><select id="mode"><option value="0" data-t="m0"></option><option value="1" data-t="m1"></option><option value="2" data-t="m2"></option></select></label>
+<label><span data-t="th"></span><input id="th" type="number" value="75" min="20" max="100"></label>
+<label class="check"><input type="checkbox" id="unload"> <span data-t="unload"></span></label>
+<label class="check"><input type="checkbox" id="better" checked> <span data-t="better"></span></label>
+<fieldset><legend data-t="dloc"></legend>
+<div class="row"><input id="pos" dir="ltr" inputmode="text" placeholder="47.18000, -1.55000" data-al="dcoord"><button id="apply" data-t="apply"></button></div>
+<div class="row"><button id="pick" data-t="pick" aria-pressed="false"></button><button id="centre" data-t="centre"></button></div>
+<small data-t="dhelp"></small></fieldset>
+<button id="go" class="main" data-t="go"></button>
+<div class="row"><button id="play" data-t="play" disabled></button><button id="csv" data-t="csv" disabled></button><button id="reset" data-t="reset"></button></div>
+<label><span data-t="speed"></span><input id="v" type="range" min="1" max="10" value="4"></label>
+</section>
+<fieldset class="side"><legend data-t="cov"></legend><label><span data-t="radius"></span><input id="radius" type="number" value="200" min="50" max="1000" step="50"></label>
+<label><span data-t="popl"></span><input id="pop" type="number" min="0"></label>
+<label><span data-t="popf"></span><input id="popfile" type="file" accept=".geojson,.json"></label>
+<div class="row"><button id="cov" data-t="cov"></button><button id="covoff" data-t="hide"></button></div><p id="covres"></p></fieldset>
+<p id="cmp" class="side"></p>
+<details class="assume"><summary data-t="assume"></summary>
+<label><span data-t="mstop"></span><input id="mstop" type="number" value="2" min="0" step="0.5"></label>
+<label><span data-t="l100"></span><input id="l100" type="number" value="45" min="0"></label>
+<label><span data-t="price"></span><input id="price" type="number" value="1.7" min="0" step="0.05"></label>
+<label><span data-t="shift"></span><input id="shift" type="number" value="7" min="1" step="0.5"></label></details>
+<p id="msg" role="status"></p><div id="res"></div>
+<div id="tools"><div class="row"><button id="save" data-t="save" disabled></button><button id="geo" disabled>GeoJSON</button><button id="print" data-t="print" disabled></button></div><div id="scen"></div></div>
+<details><summary data-t="method"></summary><p data-t="about"></p></details>
+</aside><div id="map"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="heat.js"></script><script src="data.js"></script><script src="communes.js"></script><script src="zones.js"></script><script src="solver.js"></script><script src="app.js"></script><script src="features.js"></script>
+</body></html>
