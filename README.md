@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://github.com/mohamedaitabdelmalik/projet_collecte_dechets_nantes_france/blob/main/Photos/Screenshot%202026-12-26%20003448.png" alt="Waste Collection Tour Optimiser, Nantes Métropole" width="100%">
+<img src="https://raw.githubusercontent.com/mohamedaitabdelmalik/projet_collecte_dechets_nantes_france/b27d93621372d7db7d22c08336360a895937d55a/assets/banner.svg" alt="Waste Collection Tour Optimiser, Nantes Métropole" width="100%">
 
 <br>
 
