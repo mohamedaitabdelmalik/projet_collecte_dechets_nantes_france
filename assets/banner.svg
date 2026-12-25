@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" font-family="Segoe UI,Helvetica,Arial,sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b3b46"/><stop offset="1" stop-color="#11776a"/></linearGradient></defs>
+<rect width="1200" height="340" rx="28" fill="url(#g)"/>
+<g stroke="#ffffff" stroke-opacity=".08" stroke-width="14" fill="none"><path d="M620 0 L760 340M860 0 L820 340M1080 0 L960 340M560 90 L1200 60M600 220 L1200 260"/></g>
+<g fill="none" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M905 170 L780 90 L700 190 L790 270 L905 170" stroke="#c7f464"/>
+<path d="M905 170 L1010 70 L1130 130 L1055 215 L905 170" stroke="#ff6b5e"/>
+<path d="M905 170 L1110 280" stroke="#7fb2ff" stroke-dasharray="2 18"/></g>
+<g fill="#fff" stroke="#0b3b46" stroke-width="5"><circle cx="780" cy="90" r="14"/><circle cx="700" cy="190" r="14"/><circle cx="790" cy="270" r="14"/><circle cx="1010" cy="70" r="14"/><circle cx="1130" cy="130" r="14"/><circle cx="1055" cy="215" r="14"/><circle cx="1110" cy="280" r="14"/></g>
+<rect x="877" y="142" width="56" height="56" rx="14" fill="#c7f464"/><path d="M890 186v-24l10 7v-7l10 7v-7h10v24z" fill="#0b3b46"/>
+<text x="60" y="112" font-size="54" font-weight="700" fill="#fff">Waste Collection</text>
+<text x="60" y="174" font-size="54" font-weight="700" fill="#c7f464">Tour Optimiser</text>
+<text x="62" y="224" font-size="23" fill="#fff">Nantes Métropole · 24 municipalities · FR | AR | EN</text>
+<text x="62" y="272" font-size="18" fill="#bfe3da">Master in Applied Geomatics · FSBM Casablanca</text>
+</svg>
